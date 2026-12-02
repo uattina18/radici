@@ -40,6 +40,9 @@
   --color-sand: #e6bc95;
   --color-rust: #984c08;
   --color-white: #fff;
+  --color-terra-light: #b88960;
+  --color-manifesto-dim: #3a200c;
+  --color-ink-soft: color-mix(in srgb, var(--color-ink) 75%, transparent);
 
   color-scheme: light;
 
@@ -57,6 +60,8 @@
 [data-theme="dark"] {
   --color-bg: #292824;
   --color-ink: #e8e3d8;
+  --color-terra-text: #b88960;
+  --color-ink-soft: color-mix(in srgb, var(--color-ink) 75%, transparent);
   color-scheme: dark;
 }
 
