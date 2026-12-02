@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import manifestoImage from "../assets/img/manifesto-legno.jpg";
+import manifestoImage from "../assets/img/manifesto-legno.webp";
 
 const manifestoText =
   "Crediamo in un'architettura che nasce dalla materia, dialoga con il paesaggio e dà forma a un modo più consapevole di abitare.";

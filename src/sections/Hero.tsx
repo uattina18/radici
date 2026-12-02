@@ -1,4 +1,4 @@
-import heroPoster from "../assets/img/hero-poster.jpg";
+import heroPoster from "../assets/img/hero-poster.webp";
 import heroVideo from "../assets/video/hero.mp4";
 function Hero() {
   return (

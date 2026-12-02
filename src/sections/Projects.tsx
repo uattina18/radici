@@ -1,9 +1,9 @@
 import { useState } from "react";
-import villaCover from "../assets/img/villa-alessandra-cover.jpg";
-import villaPlan from "../assets/img/villa-alessandra-planimetria.jpg";
-import villaScala from "../assets/img/villa-alessandra-scala.jpg";
-import villaTerrazza from "../assets/img/villa-alessandra-terrazza.jpg";
-import villaSuite from "../assets/img/villa-alessandra-suite.jpg";
+import villaCover from "../assets/img/villa-alessandra-cover.webp";
+import villaPlan from "../assets/img/villa-alessandra-planimetria.webp";
+import villaScala from "../assets/img/villa-alessandra-scala.webp";
+import villaTerrazza from "../assets/img/villa-alessandra-terrazza.webp";
+import villaSuite from "../assets/img/villa-alessandra-suite.webp";
 
 const projectAreas = [
   {

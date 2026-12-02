@@ -1,8 +1,8 @@
-import legnoImage from "../assets/img/materiale-legno.jpg";
-import canapaImage from "../assets/img/materiale-canapa.jpg";
-import pagliaImage from "../assets/img/materiale-paglia.jpg";
-import sugheroImage from "../assets/img/materiale-sughero.jpg";
-import calceImage from "../assets/img/materiale-calce.jpg";
+import legnoImage from "../assets/img/materiale-legno.webp";
+import canapaImage from "../assets/img/materiale-canapa.webp";
+import pagliaImage from "../assets/img/materiale-paglia.webp";
+import sugheroImage from "../assets/img/materiale-sughero.webp";
+import calceImage from "../assets/img/materiale-calce.webp";
 import { useEffect, useRef, useState } from "react";
 
 const materials = [

@@ -1,8 +1,8 @@
 import { useState } from "react";
-import ascoltoImage from "../assets/img/metodo-ascolto.jpg";
-import progettoImage from "../assets/img/metodo-progetto.jpg";
-import cantiereImage from "../assets/img/metodo-cantiere.jpg";
-import consegnaImage from "../assets/img/metodo-consegna.jpg";
+import ascoltoImage from "../assets/img/metodo-ascolto.webp";
+import progettoImage from "../assets/img/metodo-progetto.webp";
+import cantiereImage from "../assets/img/metodo-cantiere.webp";
+import consegnaImage from "../assets/img/metodo-consegna.webp";
 
 const steps = [
   {
