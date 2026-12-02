@@ -1,5 +1,5 @@
 import { useState } from "react";
-import heroPoster from "../assets/img/hero-poster.webp";
+
 import heroVideo from "../assets/video/hero.mp4";
 
 function Hero() {
@@ -18,12 +18,17 @@ function Hero() {
           muted
           loop
           playsInline
-          poster={heroPoster}
+          poster="/hero-poster.webp"
         >
           <source src={heroVideo} type="video/mp4" />
         </video>
       ) : (
-        <img className="hero__video" src={heroPoster} alt="" />
+        <img
+          className="hero__video"
+          src="/hero-poster.webp"
+          alt=""
+          fetchPriority="high"
+        />
       )}
       <div className="hero__overlay" />
       <div className="hero__content">
